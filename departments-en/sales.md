@@ -120,6 +120,7 @@ Trigger personalized outreach when target companies show buying signals — fund
 - [Leadership Change Outreach](https://elasticflow.app/hub/skills/leadership-change-outreach) `/leadership-change-outreach` — Outbound triggered by VP+ leadership changes at target accounts. ([Source](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/composites/leadership-change-outreach)) _Skill · Gooseworks · Claude · ChatGPT · OpenClaw · API key · Free_
 - [News Signal Outreach](https://elasticflow.app/hub/skills/news-signal-outreach) `/news-signal-outreach` — Turn any news event about target companies into personalized outreach. ([Source](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/composites/news-signal-outreach)) _Skill · Gooseworks · Claude · ChatGPT · OpenClaw · API key · Free_
 - [Newsletter Monitor](https://elasticflow.app/hub/skills/newsletter-monitor) `/newsletter-monitor` — Scan inbox newsletters for keyword campaign matches — newsletters as a buying-signal feed. ([Source](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/composites/newsletter-monitor)) _Skill · Gooseworks · Claude · ChatGPT · OpenClaw · API key · Free_
+- [Leadsets MCP Server](https://www.leadsets.ai) — Unlimited B2B contact and company data API and remote MCP server for AI agents (250M+ people, 80M+ companies, work email verification, and hiring signals). ([Source](https://github.com/leadsets/leadsets-mcp)) _MCP · Leadsets · Claude · ChatGPT · OpenClaw · API key · Freemium_
 
 ## Related departments
 
